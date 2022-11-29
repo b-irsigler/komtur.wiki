@@ -11,9 +11,20 @@ Welcome to the komtur wiki!
 ## NPC stats
 ### Komtur:
 Song: Der Komtur (Kreuzritter Remix)
+Slow Aura, big radius, slow decreases with growing distance
+Chase, bigger radius
+Ranting at Player when close
 
 ### Der Grüne:
 Song: SITD - Snuff Machinery
+Randomwalks Map, stops when near Player and opens chat bubble with deal option
+Offers deal: "Help" for "Kiss" (e.g. 10 Buchen for Spinne spawn)
+Disappers for some minutes after interaction
 
 
+### Die Spinne
+Spawns after first positive interaction with Der Grüne
+Begins to chase when close to player
+Upon collision player loses consciousness and loses all Buchen that are on character, player akes up at chapel (safe space)
+For subsequent deals with Der Grüne Spinne gets more aggressive and penalties for getting caught increase
 
