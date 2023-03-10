@@ -1,3 +1,15 @@
+# Conventions
+
+## Naming
+- pascal case for scene/node names
+- snake case for in code functions and variables
+
+## Signal usage
+- signals should be instanced in code https://docs.godotengine.org/en/3.5/getting_started/step_by_step/signals.html
+- we should try not to constantly reroute signals if we go through several layers of nodes
+
+## Dev
+
 # Engines
 
 ## Unity
