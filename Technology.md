@@ -5,3 +5,10 @@ We want the game to 2d tile-based isometric graphics. We have to agree on the ti
 - https://itch.io/game-assets/free/tag-isometric
 
 For characters, assets might be harder to find. 
+
+# VFX
+Effect shaders with noise textures: https://www.youtube.com/watch?v=eU-F-xuEo7s
+
+# Design patterns
+Global signal bus, object pooling, state machines with nodes: https://www.youtube.com/watch?v=UuEqUN98uZo
+
